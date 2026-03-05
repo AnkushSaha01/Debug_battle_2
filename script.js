@@ -73,7 +73,7 @@ function updateValues() {
 
   transactions.forEach((transaction) => {
     const amt = parseFloat(transaction.amount);
-    
+
     if (transaction.type === "income") {
       inc += amt;
       total += amt;
@@ -120,7 +120,7 @@ function renderTransactions() {
             <div class="item-amount ${itemClass}">
                 ${sign}$${Math.abs(transaction.amount)}
             </div>
-            <button class="delete-btn" onclick="removeTransaction('${transaction.id}')">
+            <button class="delete-btn" onclick="removeTransaction(${transaction.id})">
                 🗑️
             </button>
         `;
